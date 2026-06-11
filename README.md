@@ -9,13 +9,10 @@
 ## 🧐 About Me
 
 - 🔭 I'm currently Studying on **University of Jember**
-- 🌱 I'm currently learning **Python**
-- 💬 Ask me about **something**
+- 🌱 I'm currently learning **Python,C++ and machine learning**
+- 💬 Ask me about **Something**
 - 📫 How to reach me: **diasparvez996@gmail.com**
 - ⚡ Fun fact: **I love drama and movie**
-
-## 🏆 GitHub Trophy
-![Trophy](https://github-profile-trophy.vercel.app/?username=DiasCoder0&theme=onedark&column=8)
 
 ## 📊 GitHub Statistics
 <p align="center">
@@ -78,7 +75,7 @@
   <a href="https://linkedin.com/in/Dias Faizullah Parvez">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://instagram.com/diaskenasnbt">
+  <a href="https://instagram.com/diasfp._">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
