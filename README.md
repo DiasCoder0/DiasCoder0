@@ -81,7 +81,7 @@
 </p>
 
 ## 📈 Activity Graph
-[![Excelyno's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=DiasCoder0&theme=dracula)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Vezzy's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=DiasCoder0)](https://github.com/DiasCoder0/github-readme-activity-graph)
 
 
 
