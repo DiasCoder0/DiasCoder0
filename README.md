@@ -2,10 +2,11 @@
 
 <div align="center">
 
-  <img src="https://media.giphy.com/media/qTELhZuDdRSLIVkhQt/giphy.gif" width="480" alt="Vinland Saga">
+  <!-- Banner: Cyberpunk Night City Pixel Art -->
+  <img src="https://media3.giphy.com/media/9B7XwCQZRQfQs/giphy.gif" width="100%" alt="Cyberpunk Night City"/>
 
   <p align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=A942F5&center=true&vCenter=true&width=500&lines=DECRYPTING_PROFILE...;IDENTITY_CONFIRMED;WELCOME_AGENT_VEZZY;ENJOY_YOUR_STAY" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=30&pause=1000&color=A942F5&center=true&vCenter=true&width=700&height=80&lines=DECRYPTING+PROFILE...;IDENTITY+CONFIRMED;WELCOME+TO+MY+GITHUB+UNIVERSE;ENJOY+YOUR+STAY+AGENT" alt="Typing SVG" />
   </p>
 
 </div>
@@ -16,42 +17,50 @@
 
 **[SYSTEM_LOG]**
 
+<img align="right" height="150" src="https://media1.tenor.com/m/odp9jZXti54AAAAd/aigis-smile.gif" alt="Aigis Persona 3"/>
+
 > *Subject identified as **Vezzy**, embedded in the University of Jember node. Observations show multi-discipline aptitude ranging from data to security. Proceed with collaboration...*
 
-* **🔭 Current Focus:** Exploring Machine Learning & Data Science
-* **🌱 Skill Training:** Python, Data Analysis, System Design
-* **👯 Collaboration:** Open to infiltrate the tech industry with fellow developers
-* **💬 Intel:** Ask me about data, security, or web development
-* **⚡ Fun Fact:** The agent works best when the coffee bar is full
+| 😎 Dias Faizullah Parvez |
+| :--- |
+| 🎓 Informatics student at **University of Jember (UNEJ), Indonesia 🇮🇩** |
+| 📚 Currently exploring **Machine Learning & Data Science** |
+| 🔐 Interested in **Cybersecurity & System Analysis** |
+| 🌐 Building with **Web Development & UI/UX** |
+| ⚡ Fun Fact: The agent works best when the coffee bar is full |
+
+<h3 align="left">🔗 Connect with me :</h3>
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/diasfaizullahparvez" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.instagram.com/diasfp._" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="mailto:diasparvez996@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
 ---
 
 ### 🛠️ TACTICAL GEAR (TECH STACK)
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white">
-  <img src="https://img.shields.io/badge/PGAdmin-336791?style=for-the-badge&logo=postgresql&logoColor=white">
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=windows,git,figma,postgres,python,html,css,js,php,cpp,cs,laravel,tailwind&perline=10" />
+  </a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Laragon-3C8738?style=for-the-badge&logo=wampserver&logoColor=white">
-  <br>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white">
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white">
-  <br>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white">
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white">
   <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white">
   <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white">
-  <br>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white">
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
-  <img src="https://img.shields.io/badge/Scikit%20Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white">
 </p>
 
 ---
@@ -80,4 +89,21 @@
   <!-- Trophies -->
   <img src="https://github-trophies.vercel.app/?username=DiasCoder0&theme=radical&row=1&column=8&margin-w=15&margin-h=15&no-bg=true"/>
 
+</div>
+
+---
+
+### 🐾 TRACE LOG (CONTRIBUTION GRAPH)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiasCoder0/DiasCoder0/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiasCoder0/DiasCoder0/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/DiasCoder0/DiasCoder0/output/pacman-contribution-graph.svg">
+</picture>
+
+---
+
+<div align="center">
+  <!-- Footer GIF: Super Mario -->
+  <img src="https://media.giphy.com/media/JmUdDsuDNGhU6xsvN8/giphy.gif" width="100%" alt="Super Mario Footer"/>
 </div>
