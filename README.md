@@ -62,16 +62,22 @@
 
 <div align="center">
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DiasCoder0&theme=github_dark&animation=sequence&duration=4&name=Vezzy)
+  <!-- Row 0: Profile Details (full width) -->
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DiasCoder0&theme=github_dark&animation=sequence&duration=4&name=Vezzy" width="100%"/>
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DiasCoder0&theme=github_dark&animation=sequence&duration=4)
+  <!-- Row 1: Repos per Language | Most Commit Language -->
+  <table><tr>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DiasCoder0&theme=github_dark&animation=sequence&duration=4"/></td>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DiasCoder0&theme=github_dark&animation=sequence&duration=4"/></td>
+  </tr></table>
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DiasCoder0&theme=github_dark&animation=sequence&duration=4)
+  <!-- Row 2: Stats | Productive Time -->
+  <table><tr>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DiasCoder0&theme=github_dark&animation=sequence&duration=4"/></td>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=DiasCoder0&theme=github_dark&animation=sequence&duration=4&utcOffset=7"/></td>
+  </tr></table>
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DiasCoder0&theme=github_dark&animation=sequence&duration=4)
-
-![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=DiasCoder0&theme=github_dark&animation=sequence&duration=4&utcOffset=7)
-
-![Trophies](https://github-trophies.vercel.app/?username=DiasCoder0&theme=radical&row=1&column=8&margin-w=15&margin-h=15&no-bg=true)
+  <!-- Trophies -->
+  <img src="https://github-trophies.vercel.app/?username=DiasCoder0&theme=radical&row=1&column=8&margin-w=15&margin-h=15&no-bg=true"/>
 
 </div>
