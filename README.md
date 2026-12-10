@@ -3,7 +3,7 @@
 <div align="center">
 
   <!-- Banner: Cyberpunk Night City Pixel Art -->
-  <img src="https://media3.giphy.com/media/9B7XwCQZRQfQs/giphy.gif" width="100%" alt="Cyberpunk Night City"/>
+  <img src="https://media2.giphy.com/media/6TogctrYDmRMc/giphy.gif" width="100%" alt="Cyberpunk Night City"/>
 
   <p align="center">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=30&pause=1000&color=A942F5&center=true&vCenter=true&width=700&height=80&lines=DECRYPTING+PROFILE...;IDENTITY+CONFIRMED;WELCOME+TO+MY+GITHUB+UNIVERSE;ENJOY+YOUR+STAY+AGENT" alt="Typing SVG" />
@@ -105,5 +105,5 @@
 
 <div align="center">
   <!-- Footer GIF: Super Mario -->
-  <img src="https://media.giphy.com/media/JmUdDsuDNGhU6xsvN8/giphy.gif" width="100%" alt="Super Mario Footer"/>
+  <img src="https://media.giphy.com/media/f9w0K7c8vqYwuSPRHU/giphy.gif" width="100%" alt="Super Mario Footer"/>
 </div>
