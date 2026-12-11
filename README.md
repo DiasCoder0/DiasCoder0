@@ -2,8 +2,8 @@
 
 <div align="center">
 
-  <!-- Banner: Cyberpunk Night City Pixel Art -->
-  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/d48893bd-0757-481c-8d7e-ba3e163feae7" width="100%" alt="Cyberpunk Night City"/>
+  <!-- Banner -->
+  <img src="banner.jpg" width="100%" alt="Banner"/>
 
   <p align="center">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=30&pause=1000&color=A942F5&center=true&vCenter=true&width=700&height=80&lines=DECRYPTING+PROFILE...;IDENTITY+CONFIRMED;WELCOME+TO+MY+GITHUB+UNIVERSE;ENJOY+YOUR+STAY+AGENT" alt="Typing SVG" />
@@ -17,7 +17,7 @@
 
 **[SYSTEM_LOG]**
 
-<img align="right" height="150" src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif" alt="Night Chill Coder"/>
+<img align="right" height="150" src="https://media.giphy.com/media/Basrh159dGwKY/giphy.gif" alt="8bit GIF"/>
 
 > *Subject identified as **Vezzy**, embedded in the University of Jember node. Observations show multi-discipline aptitude ranging from data to security. Proceed with collaboration...*
 
