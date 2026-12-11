@@ -3,7 +3,7 @@
 <div align="center">
 
   <!-- Banner: Cyberpunk Night City Pixel Art -->
-  <img src="https://media2.giphy.com/media/6TogctrYDmRMc/giphy.gif" width="100%" alt="Cyberpunk Night City"/>
+  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/d48893bd-0757-481c-8d7e-ba3e163feae7" width="100%" alt="Cyberpunk Night City"/>
 
   <p align="center">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=30&pause=1000&color=A942F5&center=true&vCenter=true&width=700&height=80&lines=DECRYPTING+PROFILE...;IDENTITY+CONFIRMED;WELCOME+TO+MY+GITHUB+UNIVERSE;ENJOY+YOUR+STAY+AGENT" alt="Typing SVG" />
@@ -17,7 +17,7 @@
 
 **[SYSTEM_LOG]**
 
-<img align="right" height="150" src="https://media1.tenor.com/m/odp9jZXti54AAAAd/aigis-smile.gif" alt="Aigis Persona 3"/>
+<img align="right" height="150" src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif" alt="Night Chill Coder"/>
 
 > *Subject identified as **Vezzy**, embedded in the University of Jember node. Observations show multi-discipline aptitude ranging from data to security. Proceed with collaboration...*
 
@@ -105,5 +105,5 @@
 
 <div align="center">
   <!-- Footer GIF: Super Mario -->
-  <img src="https://media.giphy.com/media/f9w0K7c8vqYwuSPRHU/giphy.gif" width="100%" alt="Super Mario Footer"/>
+  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="100%" alt="Super Mario Footer"/>
 </div>
