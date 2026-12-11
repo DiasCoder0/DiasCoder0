@@ -49,7 +49,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=windows,git,figma,postgres,python,html,css,js,php,cpp,cs,scala,laravel,tailwind&perline=10" />
+    <img src="https://skillicons.dev/icons?i=windows,git,figma,postgres,vscode,visualstudio,vercel,dotnet,powershell,arduino,python,html,css,js,php,c,cpp,cs,scala,laravel,tailwind&perline=10" />
   </a>
 </p>
 
