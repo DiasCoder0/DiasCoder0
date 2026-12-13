@@ -43,6 +43,18 @@
   </a>
 </p>
 
+<h3 align="left">📊 Profile Badges :</h3>
+
+<p align="left">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=DiasCoder0.DiasCoder0" alt="Visitors"/>
+  <br><br>
+  <img src="https://img.shields.io/github/followers/DiasCoder0?label=FOLLOWERS&style=flat-square&logo=github&logoColor=white&labelColor=1a1a2e&color=A942F5" alt="Followers"/>
+  <img src="https://img.shields.io/badge/RANK-DATA%20ANALYST-A942F5?style=flat-square&logo=github&logoColor=white&labelColor=1a1a2e" alt="Rank"/>
+  <img src="https://img.shields.io/badge/FACULTY-INFORMATICS-02A8FF?style=flat-square&logo=academia&logoColor=white&labelColor=1a1a2e" alt="Faculty"/>
+  <img src="https://img.shields.io/badge/GITHUB-DiasCoder0-F05032?style=flat-square&logo=github&logoColor=white&labelColor=1a1a2e" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/SINCE-2024-FFD700?style=flat-square&logo=github&logoColor=white&labelColor=1a1a2e" alt="Since"/>
+</p>
+
 ---
 
 ### 🛠️ TACTICAL GEAR (TECH STACK)
@@ -106,6 +118,37 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiasCoder0/DiasCoder0/output/pacman-contribution-graph.svg">
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/DiasCoder0/DiasCoder0/output/pacman-contribution-graph.svg">
 </picture>
+
+---
+
+## 📦 SELECTED REPOS
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/DiasCoder0/WADULIN">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=DiasCoder0&repo=WADULIN&show_owner=true&hide_border=true&bg_color=0d0d16&border_color=A942F5&icon_color=02A8FF&text_color=e9e9f5&title_color=A942F5" alt="WADULIN"/>
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/DiasCoder0/SIRAMKOM">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=DiasCoder0&repo=SIRAMKOM&show_owner=true&hide_border=true&bg_color=0d0d16&border_color=A942F5&icon_color=02A8FF&text_color=e9e9f5&title_color=A942F5" alt="SIRAMKOM"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/DiasCoder0/HYDRIVA">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=DiasCoder0&repo=HYDRIVA&show_owner=true&hide_border=true&bg_color=0d0d16&border_color=A942F5&icon_color=02A8FF&text_color=e9e9f5&title_color=A942F5" alt="HYDRIVA"/>
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/DiasCoder0/InvenTrack">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=DiasCoder0&repo=InvenTrack&show_owner=true&hide_border=true&bg_color=0d0d16&border_color=A942F5&icon_color=02A8FF&text_color=e9e9f5&title_color=A942F5" alt="InvenTrack"/>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
