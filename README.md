@@ -98,14 +98,14 @@
     <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=DiasCoder0&theme=github_dark&animation=sequence&duration=4&utcOffset=7"/></td>
   </tr></table>
 
-  <!-- Trophies -->
-  <img src="https://github-trophies.vercel.app/?username=DiasCoder0&theme=radical&row=1&column=8&margin-w=15&margin-h=15&no-bg=true"/>
-
   <!-- Row 3: Streak | GitHub Stats -->
   <table><tr>
     <td><img src="https://github-readme-streak-stats.herokuapp.com/?user=DiasCoder0&theme=github-dark-blue&hide_border=true"/></td>
     <td><img src="https://github-readme-stats.vercel.app/api?username=DiasCoder0&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true"/></td>
   </tr></table>
+
+  <!-- Trophies -->
+  <img src="https://github-trophies.vercel.app/?username=DiasCoder0&theme=radical&row=1&column=8&margin-w=15&margin-h=15&no-bg=true"/>
 
 </div>
 
