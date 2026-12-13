@@ -49,7 +49,7 @@
   <img src="https://visitor-badge.laobi.icu/badge?page_id=DiasCoder0.DiasCoder0" alt="Visitors"/>
   <br><br>
   <img src="https://img.shields.io/github/followers/DiasCoder0?label=FOLLOWERS&style=flat-square&logo=github&logoColor=white&labelColor=1a1a2e&color=A942F5" alt="Followers"/>
-  <img src="https://img.shields.io/github/following/DiasCoder0?label=FOLLOWING&style=flat-square&logo=github&logoColor=white&labelColor=1a1a2e&color=02A8FF" alt="Following"/>
+  <img src="https://img.shields.io/badge/FOLLOWING-20-02A8FF?style=flat-square&logo=github&logoColor=white&labelColor=1a1a2e" alt="Following"/>
   <img src="https://img.shields.io/badge/FACULTY-INFORMATICS-02A8FF?style=flat-square&logo=academia&logoColor=white&labelColor=1a1a2e" alt="Faculty"/>
   <img src="https://img.shields.io/badge/GITHUB-DiasCoder0-F05032?style=flat-square&logo=github&logoColor=white&labelColor=1a1a2e" alt="GitHub"/>
   <img src="https://img.shields.io/badge/SINCE-2024-FFD700?style=flat-square&logo=github&logoColor=white&labelColor=1a1a2e" alt="Since"/>
