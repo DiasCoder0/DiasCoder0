@@ -61,7 +61,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=windows,git,figma,postgres,vscode,visualstudio,vercel,dotnet,powershell,arduino,python,html,css,js,php,c,cpp,cs,scala,laravel,tailwind&perline=10" />
+    <img src="https://skillicons.dev/icons?i=windows,git,figma,postgres,vscode,visualstudio,vercel,dotnet,powershell,arduino,raspberrypi,python,html,css,js,php,c,cpp,cs,scala,laravel,react,tailwind&perline=10" />
   </a>
 </p>
 
@@ -73,6 +73,7 @@
   <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white">
   <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white">
   <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white">
+  <img src="https://custom-icon-badges.demolab.com/badge/Oracle%20Data%20Modeler-F80000?style=for-the-badge&logo=oracle&logoColor=white">
 </p>
 
 ---
